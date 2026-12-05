@@ -526,3 +526,4 @@ The Monte Carlo pricing calculation can be represented as a computational graph:
 ```
 
 # 9. Delta Comparison method
+***Working on this ** devloping a connector with the real market meanwhile
